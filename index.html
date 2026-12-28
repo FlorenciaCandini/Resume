@@ -17,10 +17,11 @@
       This page requires JavaScript to display.
     </div>
   </noscript>
-  <style>@media (max-width:863px){html,body{overflow-x:hidden}}</style>
+  <meta name="viewport" content="width=864">
+  <style>html,body{-webkit-text-size-adjust:100%;text-size-adjust:100%}</style>
   <script>
-    (function(){var W=864;function fit(){var w=Math.min(window.innerWidth,document.documentElement.clientWidth||window.innerWidth);document.documentElement.style.zoom=w<W?(w/W):'';}
-    fit();window.addEventListener('resize',fit);window.addEventListener('orientationchange',fit);})();
+    (function(){function fix(){document.querySelectorAll('meta[name="viewport"]').forEach(function(m){if(m.getAttribute('content')!=='width=864')m.setAttribute('content','width=864');});}
+    fix();new MutationObserver(fix).observe(document.documentElement,{childList:true,subtree:true});})();
   </script>
 </head>
 <body>
